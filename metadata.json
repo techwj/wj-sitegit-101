@@ -1,0 +1,59 @@
+{
+  "siteId": "under-100-yuan-good-finds",
+  "generatedAt": "2026-06-04T11:35:57.667958",
+  "categories": [
+    "beginner-under-100-yuan-good-finds",
+    "advanced-under-100-yuan-good-finds",
+    "tips-under-100-yuan-good-finds",
+    "history-under-100-yuan-good-finds",
+    "trending-under-100-yuan-good-finds",
+    "tutorials-under-100-yuan-good-finds"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-under-100-yuan-good-finds",
+      "category_name": "Beginner Under 100 Yuan Good Finds"
+    },
+    {
+      "category_slug": "advanced-under-100-yuan-good-finds",
+      "category_name": "Advanced Under 100 Yuan Good Finds"
+    },
+    {
+      "category_slug": "tips-under-100-yuan-good-finds",
+      "category_name": "Under 100 Yuan Good Finds Tips"
+    },
+    {
+      "category_slug": "history-under-100-yuan-good-finds",
+      "category_name": "Under 100 Yuan Good Finds History"
+    },
+    {
+      "category_slug": "trending-under-100-yuan-good-finds",
+      "category_name": "Trending Under 100 Yuan Good Finds"
+    },
+    {
+      "category_slug": "tutorials-under-100-yuan-good-finds",
+      "category_name": "Under 100 Yuan Good Finds Tutorials"
+    }
+  ],
+  "articleCount": 60,
+  "design": {
+    "site_id": "under-100-yuan-good-finds",
+    "color_scheme": {
+      "name": "Forest Green",
+      "primary": "#166534",
+      "secondary": "#22c55e",
+      "accent": "#86efac",
+      "background": "#f0fdf4",
+      "text": "#14532d",
+      "light": "#dcfce7"
+    },
+    "font": {
+      "family": "Inter, system-ui, -apple-system, sans-serif",
+      "heading": "Inter",
+      "body": "Inter"
+    },
+    "layout": "sidebar",
+    "site_title": "Under 100 Yuan Good Finds Central",
+    "articles_per_row": 4
+  }
+}

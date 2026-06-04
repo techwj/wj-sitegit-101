@@ -1,0 +1,88 @@
+# Validation Report - under-100-yuan-good-finds
+
+Generated: 2026-06-04T11:35:57.667570
+
+## Passed
+
+- ✓ Required file exists: privacy.html
+- ✓ Required file exists: cookie-policy.html
+- ✓ Required file exists: terms.html
+- ✓ Required file exists: ad-policy.html
+- ✓ Required file exists: contact.html
+- ✓ Required file exists: about.html
+- ✓ Required file exists: dmca.html
+- ✓ Required file exists: accessibility.html
+- ✓ Suggested file exists: data-request.html
+- ✓ Suggested file exists: do-not-sell.html
+- ✓ Suggested file exists: third-party-disclosure.html
+- ✓ Suggested file exists: disclaimer.html
+- ✓ Suggested file exists: external-link-policy.html
+- ✓ Suggested file exists: content-policy.html
+- ✓ Suggested file exists: security-policy.html
+- ✓ Suggested file exists: children-privacy.html
+- ✓ Suggested file exists: refund-policy.html
+- ✓ Suggested file exists: faq.html
+- ✓ Suggested file exists: press-kit.html
+- ✓ Suggested file exists: feedback.html
+- ✓ Suggested file exists: code-of-conduct.html
+- ✓ Article word count OK: The Ultimate Guide to Beginner Under 100 Yuan Good Finds
+- ✓ Article word count OK: Beginner Under 100 Yuan Good Finds: Everything You Need to Know
+- ✓ Article word count OK: Understanding Beginner Under 100 Yuan Good Finds
+- ✓ Article word count OK: Beginner Under 100 Yuan Good Finds Tips and Best Practices
+- ✓ Article word count OK: The History of Beginner Under 100 Yuan Good Finds
+- ✓ Article word count OK: Beginner Under 100 Yuan Good Finds in 2026: Current Trends
+- ✓ Article word count OK: Future of Beginner Under 100 Yuan Good Finds
+- ✓ Article word count OK: Common Mistakes in Beginner Under 100 Yuan Good Finds
+- ✓ Article word count OK: Beginner Under 100 Yuan Good Finds for Beginners
+- ✓ Article word count OK: Advanced Beginner Under 100 Yuan Good Finds Techniques
+- ✓ Article word count OK: The Ultimate Guide to Advanced Under 100 Yuan Good Finds
+- ✓ Article word count OK: Advanced Under 100 Yuan Good Finds: Everything You Need to Know
+- ✓ Article word count OK: Understanding Advanced Under 100 Yuan Good Finds
+- ✓ Article word count OK: Advanced Under 100 Yuan Good Finds Tips and Best Practices
+- ✓ Article word count OK: The History of Advanced Under 100 Yuan Good Finds
+- ✓ Article word count OK: Advanced Under 100 Yuan Good Finds in 2026: Current Trends
+- ✓ Article word count OK: Future of Advanced Under 100 Yuan Good Finds
+- ✓ Article word count OK: Common Mistakes in Advanced Under 100 Yuan Good Finds
+- ✓ Article word count OK: Advanced Under 100 Yuan Good Finds for Beginners
+- ✓ Article word count OK: Advanced Advanced Under 100 Yuan Good Finds Techniques
+- ✓ Article word count OK: The Ultimate Guide to Under 100 Yuan Good Finds Tips
+- ✓ Article word count OK: Under 100 Yuan Good Finds Tips: Everything You Need to Know
+- ✓ Article word count OK: Understanding Under 100 Yuan Good Finds Tips
+- ✓ Article word count OK: Under 100 Yuan Good Finds Tips Tips and Best Practices
+- ✓ Article word count OK: The History of Under 100 Yuan Good Finds Tips
+- ✓ Article word count OK: Under 100 Yuan Good Finds Tips in 2026: Current Trends
+- ✓ Article word count OK: Future of Under 100 Yuan Good Finds Tips
+- ✓ Article word count OK: Common Mistakes in Under 100 Yuan Good Finds Tips
+- ✓ Article word count OK: Under 100 Yuan Good Finds Tips for Beginners
+- ✓ Article word count OK: Advanced Under 100 Yuan Good Finds Tips Techniques
+- ✓ Article word count OK: The Ultimate Guide to Under 100 Yuan Good Finds History
+- ✓ Article word count OK: Under 100 Yuan Good Finds History: Everything You Need to Know
+- ✓ Article word count OK: Understanding Under 100 Yuan Good Finds History
+- ✓ Article word count OK: Under 100 Yuan Good Finds History Tips and Best Practices
+- ✓ Article word count OK: The History of Under 100 Yuan Good Finds History
+- ✓ Article word count OK: Under 100 Yuan Good Finds History in 2026: Current Trends
+- ✓ Article word count OK: Future of Under 100 Yuan Good Finds History
+- ✓ Article word count OK: Common Mistakes in Under 100 Yuan Good Finds History
+- ✓ Article word count OK: Under 100 Yuan Good Finds History for Beginners
+- ✓ Article word count OK: Advanced Under 100 Yuan Good Finds History Techniques
+- ✓ Article word count OK: The Ultimate Guide to Trending Under 100 Yuan Good Finds
+- ✓ Article word count OK: Trending Under 100 Yuan Good Finds: Everything You Need to Know
+- ✓ Article word count OK: Understanding Trending Under 100 Yuan Good Finds
+- ✓ Article word count OK: Trending Under 100 Yuan Good Finds Tips and Best Practices
+- ✓ Article word count OK: The History of Trending Under 100 Yuan Good Finds
+- ✓ Article word count OK: Trending Under 100 Yuan Good Finds in 2026: Current Trends
+- ✓ Article word count OK: Future of Trending Under 100 Yuan Good Finds
+- ✓ Article word count OK: Common Mistakes in Trending Under 100 Yuan Good Finds
+- ✓ Article word count OK: Trending Under 100 Yuan Good Finds for Beginners
+- ✓ Article word count OK: Advanced Trending Under 100 Yuan Good Finds Techniques
+- ✓ Article word count OK: The Ultimate Guide to Under 100 Yuan Good Finds Tutorials
+- ✓ Article word count OK: Under 100 Yuan Good Finds Tutorials: Everything You Need to Know
+- ✓ Article word count OK: Understanding Under 100 Yuan Good Finds Tutorials
+- ✓ Article word count OK: Under 100 Yuan Good Finds Tutorials Tips and Best Practices
+- ✓ Article word count OK: The History of Under 100 Yuan Good Finds Tutorials
+- ✓ Article word count OK: Under 100 Yuan Good Finds Tutorials in 2026: Current Trends
+- ✓ Article word count OK: Future of Under 100 Yuan Good Finds Tutorials
+- ✓ Article word count OK: Common Mistakes in Under 100 Yuan Good Finds Tutorials
+- ✓ Article word count OK: Under 100 Yuan Good Finds Tutorials for Beginners
+- ✓ Article word count OK: Advanced Under 100 Yuan Good Finds Tutorials Techniques
+- ✓ Ad configuration validated
